@@ -416,7 +416,7 @@ export default defineComponent({
 .option-row {
 	display: flex;
 
-    @media (max-width: 1280px) {
+    @media (max-width: 3840px) {
         flex-direction: column;
     }
 }

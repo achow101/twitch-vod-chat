@@ -65,8 +65,8 @@ export default class EmbedYouTubePlayer extends EmbedPlayer {
         this.player = null;
 
         this.player = new window.YT.Player(player_element, {
-            width: "1280",
-            height: "720",
+            width: "3860",
+            height: "2160",
             videoId: this.youtube_id,
             events: {
                 // supplied event names are broken, why?

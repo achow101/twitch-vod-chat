@@ -248,7 +248,7 @@ export default defineComponent({
 
 <style>
 :root {
-    --vodplayer-width: 1280px;
+    --vodplayer-width: 3840px;
 }
 </style>
 
@@ -263,7 +263,7 @@ export default defineComponent({
 		width: auto;
 	}
 
-    @media (max-width: 1280px) {
+    @media (max-width: 3840px) {
         width: 100%;
     }
 

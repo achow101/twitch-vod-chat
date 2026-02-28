@@ -28,8 +28,8 @@ export default defineComponent({
     } {
         return {
             // videoUrl: "",
-            videoWidth: 1280,
-            videoHeight: 720,
+            videoWidth: 3840,
+            videoHeight: 2160,
             youtubePlayer: undefined,
             YT_PLAY: 1,
             YT_PAUSE: 2,

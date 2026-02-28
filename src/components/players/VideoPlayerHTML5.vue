@@ -26,8 +26,8 @@ export default defineComponent({
     data() {
         return {
             // videoUrl: "",
-            videoWidth: 1280,
-            videoHeight: 720,
+            videoWidth: 3840,
+            videoHeight: 2160,
         };
     },
     watch: {
